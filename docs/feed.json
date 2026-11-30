@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-11-27",
+  "generatedAt": "2026-11-30",
   "title": "P&C Core Systems Job Tracker",
   "subtitle": "Guidewire, Duck Creek & Majesco roles at the top ~50 global P&C insurers",
   "platforms": {
     "guidewire": {
       "label": "Guidewire",
-      "asOf": "2026-11-26",
-      "postingCount": 42,
+      "asOf": "2026-11-30",
+      "postingCount": 41,
       "lastRun": {
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "newCount": 0,
-        "insurersChecked": 49,
+        "insurersChecked": 50,
         "insurersAttempted": 50
       },
       "postings": [
@@ -405,19 +405,6 @@
           "verificationOk": true
         },
         {
-          "id": "760997171589e965",
-          "platform": "guidewire",
-          "title": "Specialist, Software Engineer Guidewire Insurancenow- India",
-          "company": "Nationwide Mutual Group",
-          "verifiedEmployer": "IN1 Nationwide Global Services Center Private Limited",
-          "country": "India",
-          "url": "https://nationwide.wd1.myworkdayjobs.com/en-US/Nationwide_Career_India/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Specialist--Software-Engineer-Guidewire-Insurancenow--India_101054",
-          "source": "Workday nationwide.wd1.myworkdayjobs.com/Nationwide_Career_India",
-          "snippet": "Guidewire Software Engineer focused on Guidewire InsuranceNow: 'advancing and supporting Guidewire InsuranceNow solutions across critical policy management capabilities'; configure/develop/integrate Guidewire components (product model, rules, workflows, integrations, APIs).",
-          "foundAt": "2026-10-26T14:35:40Z",
-          "verificationOk": true
-        },
-        {
           "id": "2690924853373e59",
           "platform": "guidewire",
           "title": "Business Analyst Intern - Summer 2027",
@@ -564,10 +551,10 @@
     },
     "duckcreek": {
       "label": "Duck Creek",
-      "asOf": "2026-11-27",
+      "asOf": "2026-11-30",
       "postingCount": 15,
       "lastRun": {
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "newCount": 0,
         "insurersChecked": 50,
         "insurersAttempted": 50
@@ -772,12 +759,12 @@
     },
     "majesco": {
       "label": "Majesco",
-      "asOf": "2026-11-27",
+      "asOf": "2026-11-30",
       "postingCount": 2,
       "lastRun": {
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "newCount": 0,
-        "insurersChecked": 50,
+        "insurersChecked": 49,
         "insurersAttempted": 50
       },
       "postings": [

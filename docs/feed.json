@@ -6,7 +6,7 @@
     "guidewire": {
       "label": "Guidewire",
       "asOf": "2026-12-01",
-      "postingCount": 48,
+      "postingCount": 40,
       "lastRun": {
         "asOf": "2026-12-01",
         "newCount": 0,
@@ -54,19 +54,6 @@
           "verificationOk": true
         },
         {
-          "id": "48edd4b48bd7db26",
-          "platform": "guidewire",
-          "title": "Guidewire Personal Lines Domain Architect",
-          "company": "Farmers Insurance Group of Companies",
-          "verifiedEmployer": "Farmers Insurance",
-          "country": "United States",
-          "url": "https://jobs.farmersinsurance.com/job/Guidewire-Personal-Lines-Domain-Architect/1367683457/",
-          "source": "Farmers Insurance Careers",
-          "snippet": "Personal Lines Domain Architect for Guidewire InsuranceSuite / PolicyCenter platform architecture. itemprop hiringOrganization=Farmers Insurance Careers.",
-          "foundAt": "2026-09-14T05:55:00Z",
-          "verificationOk": true
-        },
-        {
           "id": "4cb0b04d680d4a77",
           "platform": "guidewire",
           "title": "Guidewire Developer",
@@ -76,19 +63,6 @@
           "url": "https://www.careers.zurich.com/job/Ciudad-de-M%C3%A9xico-Toreo-Guidewire-Developer/1355809157/",
           "source": "Zurich Careers",
           "snippet": "Guidewire Developer (PolicyCenter/ClaimCenter/BillingCenter, Gosu) at Zurich Capability Center, Mexico City (Toreo).",
-          "foundAt": "2026-09-14T05:55:00Z",
-          "verificationOk": true
-        },
-        {
-          "id": "eea3395cf7e5f217",
-          "platform": "guidewire",
-          "title": "Guidewire Lead",
-          "company": "Zurich Insurance Group AG",
-          "verifiedEmployer": "Zurich Insurance Company Ltd.",
-          "country": "Mexico",
-          "url": "https://www.careers.zurich.com/job/Ciudad-de-M%C3%A9xico-Toreo-Guidewire-Lead/1352026657/",
-          "source": "Zurich Careers",
-          "snippet": "Guidewire Lead at Zurich Capability Center, Mexico City (Toreo); InsuranceSuite configuration/development leadership.",
           "foundAt": "2026-09-14T05:55:00Z",
           "verificationOk": true
         },
@@ -145,19 +119,6 @@
           "verificationOk": true
         },
         {
-          "id": "0897604f318e98e6",
-          "platform": "guidewire",
-          "title": "Senior Technical Engineering Leader - Guidewire Billing Center (Hybrid - Boston or Webster)",
-          "company": "Mapfre SA",
-          "verifiedEmployer": "MAPFRE",
-          "country": "United States",
-          "url": "https://jobs.mapfre.com/job/Webster-Senior-Technical-Engineering-Leader-Guidewire-Billing-Center-%28Hybrid-Boston-or-Webster%29-MA-01570/1407484833/",
-          "source": "MAPFRE Careers",
-          "snippet": "Technical engineering leader for Guidewire BillingCenter (hybrid Boston/Webster, MA). itemprop hiringOrganization=MAPFRE.",
-          "foundAt": "2026-09-14T05:55:00Z",
-          "verificationOk": true
-        },
-        {
           "id": "87f715bcc08415fb",
           "platform": "guidewire",
           "title": "Senior Technical Product Manager - Guidewire Billing Center (Hybrid - Boston or Webster)",
@@ -207,32 +168,6 @@
           "source": "Zurich careers",
           "snippet": "\u30b9\u30af\u306b\u3064\u3044\u3066\u81ea\u767a\u7684\u306b\u767a\u898b\u3057\u3001\u80fd\u52d5\u7684\u306b\u5468\u308a\u3092\u5dfb\u304d\u8fbc\u3093\u3067\u5bfe\u51e6\u3059\u308b\u3053\u3068\u3092Lead\u3067\u304d\u308b\u30b9\u30ad\u30eb \u30fbGuidewire Claim Center\u306e\u958b\u767a\u5b9f\u52d9\u7d4c\u9a13\u307e\u305f\u306f\u7ba1\u7406\u7d4c\u9a13\uff12\u5e74\u4ee5\u4e0a \u30fb\u30d9\u30f3\u30c0\u30fc\u3092\u30b3\u30f3\u30c8\u30ed\u30fc\u30eb\u3057\u306a\u304c\u3089\u672c\u756a\u307e\u3067\u30ea\u30ea\u30fc\u30b9\u3057\u305f\u958b\u767a\u696d\u52d9\u7d4c\u9a13\uff12\u5e74\u4ee5\u4e0a \u30fb4\u5e74\u5236\u5927\u5352\u4ee5\u4e0a \u30fb\u65e5\u672c\u8a9e\u3067\u306e\u30d3\u30b8\u30cd\u30b9\u4f1a\u8a71\u3001\u304a\u3088\u3073\u8aad\u307f\u66f8\u304d <span s",
           "foundAt": "2026-09-14T13:06:37Z",
-          "verificationOk": true
-        },
-        {
-          "id": "91fd192b530b038d",
-          "platform": "guidewire",
-          "title": "Software Engineer - Guidewire Policy Center",
-          "company": "Mapfre SA",
-          "verifiedEmployer": "MAPFRE",
-          "country": "United States",
-          "url": "https://jobs.mapfre.com/job/Webster-Software-Engineer-Guidewire-Policy-Center-MA-01570/1436829833/",
-          "source": "jobs.mapfre.com RSS+page",
-          "snippet": "Mapfre seeking Software Engineer for Guidewire PolicyCenter and Policy Lifecycle team; design/develop/configure/test PolicyCenter (Gosu, Java, rules, PCF); Webster MA. Posted Sep 14, 2026.",
-          "foundAt": "2026-09-15T13:01:36Z",
-          "verificationOk": true
-        },
-        {
-          "id": "ace653a1deab6c1d",
-          "platform": "guidewire",
-          "title": "Senior Technical Engineering Leader - Guidewire PolicyCenter & Policy Lifecycle",
-          "company": "Mapfre SA",
-          "verifiedEmployer": "MAPFRE",
-          "country": "United States",
-          "url": "https://jobs.mapfre.com/job/Webster-Senior-Technical-Engineering-Leader-Guidewire-PolicyCenter-&-Policy-Lifecycle-MA-01570/1436847033/",
-          "source": "jobs.mapfre.com RSS+page",
-          "snippet": "Senior Technical Engineering Leader for Guidewire PolicyCenter & Policy Lifecycle; technical leadership for PolicyCenter engineering. Webster MA. Employer MAPFRE.",
-          "foundAt": "2026-09-15T13:01:37Z",
           "verificationOk": true
         },
         {
@@ -506,45 +441,6 @@
           "source": "Workday gaig.wd1.myworkdayjobs.com/GAIG_External",
           "snippet": "flows. This role also serves as a key liaison for ClaimCenter enhancements, testing, and communications while contributing to automation and artificial intelligence initiatives. This is an excellent opportunity for a cur",
           "foundAt": "2026-11-10T14:03:05Z",
-          "verificationOk": true
-        },
-        {
-          "id": "9057d2e418b9634c",
-          "platform": "guidewire",
-          "title": "Specialist Software Engineer Guidewire",
-          "company": "Nationwide Mutual Group",
-          "verifiedEmployer": "IN1 Nationwide Global Services Center Private Limited",
-          "country": "India",
-          "url": "https://nationwide.wd1.myworkdayjobs.com/en-US/Nationwide_Career_India/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Specialist-Software-Engineer-Guidewire_101086",
-          "source": "Workday nationwide.wd1.myworkdayjobs.com/Nationwide_Career_India",
-          "snippet": "rdinary care. - This role supports Scrum Sharks Guidewire Team, supporting PET Insurance across Nationwide Financials. This position will focus primarily on providing high quality, efficient technology solutions to bus",
-          "foundAt": "2026-11-16T13:50:17Z",
-          "verificationOk": true
-        },
-        {
-          "id": "33461fca26e0cec1",
-          "platform": "guidewire",
-          "title": "Specialist Technology Analyst - Guidewire",
-          "company": "Nationwide Mutual Group",
-          "verifiedEmployer": "IN1 Nationwide Global Services Center Private Limited",
-          "country": "India",
-          "url": "https://nationwide.wd1.myworkdayjobs.com/en-US/Nationwide_Career_India/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Specialist-Technology-Analyst---Guidewire_101231",
-          "source": "Workday nationwide.wd1.myworkdayjobs.com/Nationwide_Career_India",
-          "snippet": "cations, etc.) This role supports Scrum Sharks Guidewire Team, supporting PET Insurance across Nationwide Financials. This position will focus primarily on providing high quality, efficient technology solutions to bus",
-          "foundAt": "2026-11-16T13:50:18Z",
-          "verificationOk": true
-        },
-        {
-          "id": "4c934d4b141f9f0e",
-          "platform": "guidewire",
-          "title": "Consultant, Software Engineer Guidewire",
-          "company": "Nationwide Mutual Group",
-          "verifiedEmployer": "IN1 Nationwide Global Services Center Private Limited",
-          "country": "India",
-          "url": "https://nationwide.wd1.myworkdayjobs.com/en-US/Nationwide_Career_India/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Consultant--Software-Engineer-Guidewire_101085-1",
-          "source": "Workday nationwide.wd1.myworkdayjobs.com/Nationwide_Career_India",
-          "snippet": "n applications This role supports Scrum Sharks Guidewire Team, supporting PET Insurance across Nationwide Financials. This position will focus primarily on providing high quality, efficient technology solutions to bus",
-          "foundAt": "2026-11-16T13:50:19Z",
           "verificationOk": true
         },
         {

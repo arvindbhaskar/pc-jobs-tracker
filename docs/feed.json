@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02",
+  "generatedAt": "2026-12-03",
   "title": "P&C Core Systems Job Tracker",
   "subtitle": "Guidewire, Duck Creek & Majesco roles at the top ~50 global P&C insurers",
   "platforms": {
@@ -538,10 +538,10 @@
     },
     "duckcreek": {
       "label": "Duck Creek",
-      "asOf": "2026-12-01",
+      "asOf": "2026-12-02",
       "postingCount": 15,
       "lastRun": {
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "newCount": 0,
         "insurersChecked": 50,
         "insurersAttempted": 50
@@ -746,12 +746,12 @@
     },
     "majesco": {
       "label": "Majesco",
-      "asOf": "2026-12-01",
+      "asOf": "2026-12-02",
       "postingCount": 2,
       "lastRun": {
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "newCount": 0,
-        "insurersChecked": 49,
+        "insurersChecked": 48,
         "insurersAttempted": 50
       },
       "postings": [
